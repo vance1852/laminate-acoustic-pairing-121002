@@ -1,0 +1,5 @@
+rack,slot_emitting,slot_receiving,delay_us,amplitude_gain,effective_until_min
+rack-A,near,far,1.2,0.16,22
+rack-A,far,near,1.2,0.11,22
+rack-B,near,far,0.66,0.075,31
+rack-B,far,near,0.66,0.075,31

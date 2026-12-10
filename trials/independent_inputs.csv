@@ -1,0 +1,3 @@
+material,speed_min,speed_max,density_min,density_max,local_gap_min_mm,local_gap_max_mm
+skin,2.92,2.98,1.42,1.46,0,0.13
+core,3.65,3.75,2.12,2.18,0,0.13

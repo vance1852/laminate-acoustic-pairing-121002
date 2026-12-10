@@ -1,0 +1,4 @@
+level,tangential_divisions,normal_nominal_divisions,time_sampling_us
+coarse,160,75,0.03
+middle,320,150,0.015
+fine,640,300,0.0075

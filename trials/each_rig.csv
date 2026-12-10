@@ -1,0 +1,3 @@
+station,minutes_available,wait_minutes,new_reference_minutes,isolated_minutes,paired_minutes
+common,40,0,12,17,8
+alternate,52,7,8,17,8

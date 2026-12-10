@@ -1,0 +1,4 @@
+request,side,existing_reference,reference_valid_until_min,latest_completion_min,pair_slot
+B12,front,rack-A,22,39,near
+B13,back,rack-A,22,39,far
+B14,back,rack-B,31,47,far

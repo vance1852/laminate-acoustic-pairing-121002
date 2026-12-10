@@ -1,0 +1,3 @@
+coupon,observed_side,gap_layer_min,gap_layer_max,gap_mm_min,gap_mm_max,pressure_rms_tolerance
+lot-check,front,2,4,0.065,0.13,0.0009
+pair-partner,back,2,4,0.045,0.12,0.0007
